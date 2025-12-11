@@ -1,0 +1,32 @@
+Steps to create an immutable class
+
+1.Create a final class
+2.make the fields private and final
+3.set the values of fields using only constructor
+4.donot provide any setters for these fields
+
+public final  class Student {
+
+                    private final int age;
+                    private final string name;
+ 
+                  public Student (int age, String name){
+
+                      this.age = age;
+                      this.name = name;
+                       
+                               }
+                    public int get Age(){
+
+                               return age;
+
+                             }
+                    public string getName(){
+
+                             return name;
+                  }
+                    public static void main(string [] args){
+                                 Student  student  = new student ( 20, "pankaj")
+     }
+
+}
