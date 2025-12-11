@@ -1,3 +1,4 @@
+Day 1
 Steps to create an immutable class
 
 1.Create a final class
@@ -30,3 +31,6 @@ public final  class Student {
      }
 
 }
+
+Day 2 
+System.out.println("Day 2 practice");
